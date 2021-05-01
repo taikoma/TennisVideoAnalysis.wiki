@@ -1,0 +1,6 @@
+Welcome to the TennisVideoAnalysis wiki!
+
+#選手位置を再選択したときの処理
+mouse_clicked
+reselect_player_a
+reselect_player_after
